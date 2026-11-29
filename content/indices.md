@@ -1,4 +1,4 @@
-\pagebreak\hbox{}\noheaderthispage\hfil\eject
+\pagebreak\hbox{}\noheaderthispage
 
 \vbox to 1cm{\vfil}
 

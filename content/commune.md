@@ -17,21 +17,23 @@ $
 
 #### Psalterium et Capitulum
 
-$Psautier & capitule$
+$Psaumes & capitule$
 
 > De proprium
-> $Les psaumes sont communs à tous les dimanches mais les tons changent avec les antiennes.
+> $Les psaumes sont communs à tous les dimanches, mais les tons changent avec les antiennes.
 > Chaque dimanche a ses antiennes et son capitule propres. Cf. pp.\thinspace\pageref{propre} et suivantes.$
 
 #### Hymnus
 
 $Hymne$
 
+\label{hymne}
+
 ![4:hymn:Creator alme siderum](creator_alme_siderum)
 $
 1.~Fécond auteur des cieux,
 lumière éternelle des croyants,
-Rédempteur de tous les hommes ô Jésus !
+Rédempteur de tous les hommes, ô Jésus !
 écoutez nos supplications.§
 2.~Le monde allait périr par les pièges du démon;
 dans l'élan de votre amour,
@@ -45,7 +47,7 @@ tout fléchit le genou.§
 5.~Juge souverain du dernier jour,
 nous vous en supplions, daignez nous défendre de nos ennemis
 par les armes de la grâce céleste.§\eject
-6.~Lounage, honneur, puissance et gloire à Dieu le Père et à son Fils,
+6.~Louange, honneur, puissance et gloire à Dieu le Père et à son Fils,
 ainsi qu'au saint Consolateur, dans les siècles des siècles.§
 Ainsi soit-il.
 $
@@ -53,13 +55,19 @@ $
 \medskip
 
 ![](rorate_caeli)
-$\V Cieux, répandez la rosée et que les nuées fassent pleuvoir le Juste.§
+$\V Cieux, répandez la rosée, et que les nuées fassent pleuvoir le Juste.§
 \R Que la terre s’ouvre et germe le Sauveur.$
+
+\label{capitul}
 
 \smallskip
 
 > De proprium
-> $Chaque dimanche a son antienne propre à *Magnificat*. Cf. pp.\thinspace\pageref{propre} et suivantes.$
+> $Chaque dimanche a son antienne propre à *Magnificat*. Cf. pp.\thinspace\pageref{ant1},
+> \pageref{ant2},
+> \pageref{ant3} ou
+> \pageref{ant4}
+> et suivantes.$
 
 \medskip
 
@@ -73,7 +81,7 @@ ${}$
 \bigskip
 
 > Antiphona repetitur, deinde, celebrans propriam orationem dicit.
-> $On répète l'antienne, puis l’officiant dit l'oraison propre du jour.$
+> $On répète l'antienne, puis l’officiant dit l'oraison propre du jour:$
 
 \bigskip
 
@@ -90,8 +98,10 @@ au moins diacre; à la place, on lui substitue :
 $\indent\V Seigneur, exaucez ma prière.§
 \R Et que mon cris parvienne jusqu'à vous.$
 
-> Oratione dicta, dicitur:
-> $L’oraison étant achevée, on dit:$
+> Memores adduntur.
+> Ultima oratione dicta, dicitur:
+> $On ajoute la mémoire, s'il y a lieu.
+> La dernière oraison étant achevée, on dit:$
 
 \V Dóminus vobíscum.
 \R Et cum spíritu tuo.

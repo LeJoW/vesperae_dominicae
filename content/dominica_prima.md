@@ -2,8 +2,6 @@
 
 $Propre du temps\break de l'Avent <Temps de l'Avent>$
 
-\label{propre}
-
 \vskip0pt plus 4mm
 
 ### Dominica I Adventus
@@ -12,7 +10,8 @@ $Premier dimanche de l'Avent <Premier dimanche>$
 
 ![8:ant:In illa die](in_illa_die)
 $
-\addtopline Au jour du Messie, les montagnes distilleront la douceur, et le lait et le miel découleront des collines, alleluia.
+\addtopline\addtopline Au jour du Messie, les montagnes distilleront la douceur,
+et le lait et le miel découleront des collines, alleluia.
 \rf{_Ioel 3, 18_}
 $
 
@@ -27,9 +26,10 @@ $
 
 \bigskip\bigskip
 
-![8:ant:Iucundare filia](iucundare_filia)
+![8:ant:Iucundare, filia](iucundare_filia)
 $
 Réjouis-toi, fille de Sion ; tressaille, fille de Jérusalem, alleluia.
+\rf{_Zach 9, 9_}
 $
 
 @(8G2)[110G: Psalmus 110]
@@ -43,10 +43,10 @@ $
 
 \bigskip\bigskip
 
-![5:ant:Ecce dominus veniet](ecce_dominus_veniet)
+![5:ant:Ecce Dominus veniet](ecce_dominus_veniet)
 $
-\addtopline Voici que le Seigneur va venir, et tous ses Saints avec lui ; et il paraîtra en ce jour-là une grande lumière, alleluia
-\rf{_Zach 14, 5-6_}
+\addtopline Voici que le Seigneur va venir, et tous ses saints avec lui ; et il paraîtra en ce jour-là une grande lumière, alleluia
+\rf{_Zach 14, 5-7_}
 $
 
 @(5a)[111G: Psalmus 111]
@@ -64,7 +64,7 @@ $
 
 $
 Vous tous qui êtes altérés, venez aux fontaines : cherchez le Seigneur pendant qu'on peut le trouver, alleluia.
-\rf{_Is 55, 1_}
+\rf{_Is 55, 1 & 6_}
 $
 
 @(7c)[112G: Psalmus 112]
@@ -76,7 +76,7 @@ $
 
 \bigskip\medskip
 
-![4:ant:Ecce veniet propheta](ecce_veniet_propheta)
+![4:ant:Ecce veniet Propheta](ecce_veniet_propheta)
 
 $
 Un grand Prophète viendra bientôt, et il renouvellera Jérusalem, alleluia.
@@ -97,20 +97,23 @@ $
 
 $Capitule$
 
-:Fratres, hora est jam nos de somno surgere~+ Nunc enim proprior est nostra ssalus,~\* quam cum credidimus.§
+:Fratres: Hora est iam nos de somno súrgere:+ nunc enim própior est nostra salus, \* quam cum credídimus.§
 \R Deo grátias.
 $
 Mes frères, l’heure est venue de sortir du sommeil : car notre salut est plus proche que lorsque nous avons commencé à croire.§
 \R Rendons grâces à Dieu.
 $
 
-\bigskip
+\medskip
 
-#### Canticum {Luc 1, 46-55}
+> De hymno et capitulo.
+> $Hymne et verset de l'Avent: cf. *supra*, pp.\thinspace\pageref{hymne}-\pageref{capitul}.$
 
-$Cantique de la B. Vierge Marie$
+\medskip\smallskip
 
-![8:ant:Ne timeas Maria](ne_timeas_maria)
+\label{ant1}
+
+![8:ant:Ne timeas, Maria](ne_timeas_maria)
 $
 \addtopline Ne craignez point, ô Marie, car vous avez trouvé grâce devant le Seigneur :
 voilà que vous concevrez et enfanterez un fils, alleluia.
@@ -121,15 +124,23 @@ $
 
 #### Oraison
 
-:Excita, quaesumus Domine, potentiam tuam, et veni : +
-ut ab imminentibus peccatorum nostrorum periculis, te mereamur protegente eripi, \*
-te liberante salvari.
-Qui vivs et regnas cum Deo Patre in unitate Spiritus Sancti, Deus, \*
-per omnia saecula saeculorum.§
+:Excita, quǽsumus, Dómine, poténtiam tuam, et veni:+
+ut ab imminéntibus peccatórum nostrórum perículis, te mereámur protegénte éripi,\* te liberánte salvári:
+Qui vivis et regnas cum Deo Patre in unitáte Spíritus Sancti, Deus,\*
+per ómnia sǽcula sæculórum.§
 \R Amen.
 $
-Seigneur, réveillez nos cœurs, afin qu'ils préparent la voie de votre Fils unique,
-et que nous méritions de vous servir avec des âmes purifiées,
-au moyen de l'Avènement de Celui qui vit et règne avec vous dans les siècles des siècles.§
+Faites paraître, Seigneur,
+votre puissance et venez,
+afin que nous méritions
+d'être arrachés par votre
+secours aux imminents périls
+où nos péchés nous engagent,
+et d'en être sauvés par
+votre vertu libératrice. Vous
+qui, étant Dieu, vivez et
+régnez avec Dieu le Père en
+l'unité du Saint-Esprit,
+dans tous les siècles des siècles.
 \R Ainsi soit-il.
 $

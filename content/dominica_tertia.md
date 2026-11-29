@@ -2,11 +2,12 @@
 
 $Troisième dimanche de l'Avent <Troisième dimanche>$
 
-![1:ant:Veniet Dominus et non](veniet_dominus_et_non)
+![1:ant:Veniet Dominus](veniet_dominus_et_non)
 $
 Le Seigneur viendra, et il ne tardera pas ;
 il éclairera la profondeur des ténèbres,
 et se manifestera à toutes les nations, alleluia.
+\rf{_1 Cor 4, 5_}
 $
 
 @(1a)[109G: Psalmus 109]
@@ -21,6 +22,7 @@ $Psaume 109$
 ![7:ant:Ierusalem gaude](jerusalem_gaude)
 $
 Jérusalem, réjouis-toi d'une grande joie ; car le Sauveur viendra vers toi, alleluia.
+\rf{_Zach 9, 9_}
 $
 
 @(7a)[110G: Psalmus 110]
@@ -35,6 +37,7 @@ $Psaume 110$
 ![8:ant:Dabo in Sion](dabo_in_sion)
 $
 J'établirai le salut dans Sion, et ma gloire dans Jérusalem, alleluia.
+\rf{_Is 46, 13_}
 $
 
 \rml[2.4]
@@ -53,6 +56,7 @@ $
 \addtopline Les montagnes et les collines seront abaissées :
 les chemins tortueux seront redressés, et ceux qui étaient raboteux seront aplanis :
 venez, Seigneur, et ne tardez pas, alleluia.
+\rf{_Is 40, 4_}
 $
 
 @(5a)[112G: Psalmus 112]
@@ -65,7 +69,8 @@ $Psaume 112$
 ![2:ant:Iuste et pie](juste_et_pie_vivamus)
 $
 \addtopline Vivons dans la justice et la piété,
-en attendant la bienheureuse espérance, et l'Avènement du Seigneur, alleluia.
+en attendant la bienheureuse espérance, et l'Avènement du Seigneur.
+\rf{_Tit 2, 12-13_}
 $
 
 @(2D)[113G: Psalmus 113]
@@ -73,30 +78,36 @@ $Psaume 113$
 
 ![](juste_et_pie_vivamus.ant)
 
-#### Capitulum {Rom 13, 11}
+#### Capitulum {Phil 4, 4-5}
 
 $Capitule$
 
-Fratres, Gaudete in Domino semper : +
-iterum dico, gaudete.~*
-Medestia vestra nota sit omnibus hominibus :
-Dominus enim propre est.§
+:Fratres: Gaudéte in Dómino semper:+
+íterum dico, gaudéte.~\*
+Modéstia vestra nota sit ómnibus homínibus: Dóminus enim prope est.§
 \R Deo grátias.
 $
-Mes Frères, réjouissez-vous sans cesse dans le Seigneur ;
+Mes frères, réjouissez-vous sans cesse dans le Seigneur ;
 je le dis encore une fois : réjouissez-vous.
 Que votre modestie soit connue de tous les hommes :
 car le Seigneur est proche.
 \R Rendons grâces à Dieu.
 $
 
-#### Canticum {Luc 1, 46-55}
+\bigskip
 
-$Cantique de la B. Vierge Marie$
+> De hymno et capitulo.
+> $Hymne et verset de l'Avent: cf. *supra*, pp.\thinspace\pageref{hymne}-\pageref{capitul}.\par
+> À partir du 17 décembre inclus, on chante, comme antienne à _Magnificat_, celle des Grandes Antiennes
+> qui est marquée pour le jour du mois auquel tombe ce dimanche. Cf.~pp.\thinspace\pageref{ant4} et suivantes.$
 
-![8:ant:Beata es maria](beata_es)
+\bigskip
+
+\label{ant3}
+
+![8:ant:Beata es, Maria](beata_es)
 $
-Vous êtes bienheureuse, ô Marie, parce que vous avez cru au Seigneur :
+\addtopline Vous êtes bienheureuse, ô Marie, parce que vous avez cru au Seigneur :
 les choses qui vous ont été dites de la part du Seigneur s'accompliront en vous, alleluia.
 $
 
@@ -104,10 +115,18 @@ $
 
 #### Oraison
 
-:Aurem tuam, quaesumus Domine, precibus nostris accomoda : +
-et mentis nostrae tenebras * gratia tuae visitationis illustra.
-Qui vivis et regnas.§ \R Amen.
+:Aurem tuam, quǽsumus, Dómine, précibus nostris accómmoda:+
+et mentis nostræ ténebras\* grátia tuæ visitatiónis illústra:
+Qui vivis et regnas cum Deo Patre, in unitáte Spíritus Sancti, Deus,~\*
+per ómnia sǽcula sæculórum. \R Amen.
 $
 Prêtez, Seigneur, votre oreille à nos prières, et éclairez les ténèbres de notre âme par la grâce de votre visite ;
-Vous qui vivez et régnez dans les siècles des siècles.§ \R Ainsi soit-il.
+Vous
+qui, étant Dieu, vivez et
+régnez avec Dieu le Père en
+l'unité du Saint-Esprit,
+dans tous les siècles des siècles.§
+\R Ainsi soit-il.
 $
+
+\endrule
