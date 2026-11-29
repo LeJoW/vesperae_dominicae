@@ -104,12 +104,12 @@ Mes frères, l’heure est venue de sortir du sommeil : car notre salut est plus
 \R Rendons grâces à Dieu.
 $
 
-\medskip
+\hfil
 
 > De hymno et capitulo.
 > $Hymne et verset de l'Avent: cf. *supra*, pp.\thinspace\pageref{hymne}-\pageref{capitul}.$
 
-\medskip\smallskip
+\hfil
 
 \label{ant1}
 
@@ -119,6 +119,8 @@ $
 voilà que vous concevrez et enfanterez un fils, alleluia.
 \rf{_Lc 1,30-31_}
 $
+
+\bigskip
 
 @(8G)[MagnificatG]
 
