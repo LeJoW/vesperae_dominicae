@@ -113,7 +113,7 @@ $
 
 ![8:ant:Tu es qui venturus es](tu_es_qui_venturus_es)
 $
-Êtes-vous celui qui doit venir, ou devons-nous en attendre un autre ?
+\addtopline Êtes-vous celui qui doit venir, ou devons-nous en attendre un autre ?
 Dites à Jean ce que vous avez vu :
 les aveugles voient, les morts ressuscitent,
 les pauvres sont évangélisés, alleluia. 
