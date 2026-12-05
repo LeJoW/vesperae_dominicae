@@ -2,7 +2,7 @@
 
 ### Antiphonæ Maiores
 
-$Les Grandes Antiennes {\rm «}\thinspace O\thinspace\rm »$
+$Les Grandes Antiennes {\rm «}\thinspace O\thinspace\rm » <Les Grandes Antiennes «\thinspace O\thinspace»>$
 
 \beginMaioresAntiphonæ
 \label{ant4}
