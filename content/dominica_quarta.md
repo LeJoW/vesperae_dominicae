@@ -68,7 +68,7 @@ allez à sa rencontre, et dites :
 Grande est sa puissance, et son règne n'aura pas de fin ;
 il est le Dieu, le Fort, le Dominateur,
 le Prince de la paix, alleluia, alleluia.
-\rf{_Sap 18, 15_}
+\rf{_Is 9, 6 & Lc 1, 33_}
 $
 
 @(1f)[112G: Psalmus 112]
@@ -86,6 +86,7 @@ $
 $
 Seigneur, votre toute-puissante Parole va descendre
 de ses royales demeures, alleluia.
+\rf{_Sap 18, 15_}
 $
 
 @(2D)[113G: Psalmus 113]
