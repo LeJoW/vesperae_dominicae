@@ -82,7 +82,7 @@ $
 
 \bigskip\bigskip
 
-![2:ant:Omnipotens sermo](omnipotens_sermo)
+![2:ant:Omnipotens Sermo](omnipotens_sermo)
 $
 Seigneur, votre toute-puissante Parole va descendre
 de ses royales demeures, alleluia.

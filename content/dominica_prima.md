@@ -1,6 +1,6 @@
 ## Proprium temporis Adventus
 
-$Propre du temps\break de l'Avent <Temps de l'Avent>$
+$Propre du temps\break de l'Avent <Propre du temps de l'Avent>$
 
 \vskip0pt plus 4mm
 

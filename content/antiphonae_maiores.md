@@ -39,7 +39,7 @@ $
 
 $Le 19$
 
-![2:ant:O Radix Iesse](o_radix_jesse)
+![2:ant:O radix Iesse](o_radix_jesse)
 $
 Ô rejeton de Jessé, qui êtes comme un étendard pour les peuples ;
 devant qui les rois se tiendront dans le silence, à qui les nations offriront leurs prières :
@@ -50,7 +50,7 @@ $
 
 $Le 20$
 
-![2:ant:O Clavis David](o_clavis_david_et_sceptrum)
+![2:ant:O clavis David](o_clavis_david_et_sceptrum)
 $
 \addtopline Ô Clef de David, ô sceptre de la maison d’Israël ! qui ouvrez, et nul ne peut fermer;
 qui fermez, et nul ne peut ouvrir : venez et tirez de la prison le captif qui est assis dans les ténèbres et dans l’ombre de la mort.
