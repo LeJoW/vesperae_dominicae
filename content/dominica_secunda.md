@@ -188,7 +188,8 @@ de toute tache, de nous faire
 la grâce d'arriver jusqu'à
 vous purifiés par son intercession.
 Par le même Jésus-Christ, votre Fils, notre Seigneur,
-lui qui vit et règne avec vous et le Saint-Esprit,
-Dieu, maintenant et pour les siècles des siècles.§
+qui vit et règne avec vous en l'unité du Saint-Esprit,
+Dieu, dans tous les siècles des siècles.§
 \R Ainsi soit-il.
 $
+m
