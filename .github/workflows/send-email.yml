@@ -1,0 +1,25 @@
+name: Send Email on Push via Gmail
+
+on:
+  push:
+    branches:
+      - '**'
+
+jobs:
+  send-mail:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send mail using Gmail
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: smtp.gmail.com
+          server_port: 465
+          username: ${{ secrets.GMAIL_USER }}
+          password: ${{ secrets.GOOGLE_KEY }}
+          subject: "Mise à jour sur ${{ github.repository }}"
+          to: "ludovicmariemoreau@icloud.com, elle.git.wilke@gmail.com"
+          from: ${{ github.actor }} <${{ secrets.GMAIL_USER }}>
+          html_body: |
+            <p>Une nouvelle mise à jour a été effectuée sur la branche <strong>${{ github.ref_name }}</strong> par <strong>${{ github.actor }}</strong>.</p>
+            <p><strong>Message :</strong> ${{ github.event.head_commit.message }}.</p>
+            <p><a href="${{ github.event.compare }}">Voir les modifications (Diff) sur GitHub</a>.</p>
