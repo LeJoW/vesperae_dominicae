@@ -21,7 +21,9 @@ $
 
 ![7:ant:Urbs fortitudinis](urbs_fortitudinis)
 $
-\addtopline Sion est notre ville forte ; le Sauveur en sera la muraille et le rempart : ouvrez-en la porte ; car Dieu est avec nous, alleluia.
+\addtopline\addtopline Sion est notre ville forte ;
+le Sauveur en sera la muraille et le rempart :
+ouvrez-en la porte ; car Dieu est avec nous, alleluia.
 \rf{_Is 26, 1-2 & 8, 10_}
 $
 
@@ -54,7 +56,7 @@ $
 ![1:ant:Montes et colles](montes_et_colles)
 
 $
-Les montagnes et les collines chanteront devant Dieu le cantique de louanges :
+\addtopline Les montagnes et les collines chanteront devant Dieu le cantique de louanges :
 tous les arbres des forêts applaudiront ; car le Dominateur, le Seigneur, viendra pour régner à jamais, alleluia, alleluia. 
 \rf{_Is 55, 12-13_}
 $
@@ -129,7 +131,7 @@ ut per eius advéntum\*
 purificátis tibi méntibus servíre mereámur:
 Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus,~\*
 per ómnia sǽcula sæculórum.
-Amen.
+\R Amen.
 $
 Seigneur, réveillez nos cœurs, afin qu'ils préparent la voie de votre Fils unique,
 et que nous méritions de vous servir avec des âmes purifiées,

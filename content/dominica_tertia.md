@@ -109,7 +109,7 @@ $
 
 ![8:ant:Beata es, Maria](beata_es)
 $
-\addtopline Vous êtes bienheureuse, ô Marie, parce que vous avez cru au Seigneur :
+\addtopline\addtopline Vous êtes bienheureuse, ô Marie, parce que vous avez cru au Seigneur :
 les choses qui vous ont été dites de la part du Seigneur s'accompliront en vous, alleluia.
 $
 

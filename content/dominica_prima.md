@@ -115,7 +115,7 @@ $
 
 ![8:ant:Ne timeas, Maria](ne_timeas_maria)
 $
-\addtopline Ne craignez point, ô Marie, car vous avez trouvé grâce devant le Seigneur :
+\addtopline\addtopline Ne craignez point, ô Marie, car vous avez trouvé grâce devant le Seigneur :
 voilà que vous concevrez et enfanterez un fils, alleluia.
 \rf{_Lc 1,30-31_}
 $

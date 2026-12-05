@@ -62,9 +62,8 @@ $
 \bigskip\medskip
 
 ![1:ant:Dominus veniet, occurrite](dominus_veniet_occurrite)
-
 $
-Le Seigneur va venir ;
+\addtopline Le Seigneur va venir ;
 allez à sa rencontre, et dites :
 Grande est sa puissance, et son règne n'aura pas de fin ;
 il est le Dieu, le Fort, le Dominateur,
@@ -84,7 +83,6 @@ $
 \bigskip\bigskip
 
 ![2:ant:Omnipotens sermo](omnipotens_sermo)
-
 $
 Seigneur, votre toute-puissante Parole va descendre
 de ses royales demeures, alleluia.

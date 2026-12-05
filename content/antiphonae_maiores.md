@@ -52,7 +52,7 @@ $Le 20$
 
 ![2:ant:O Clavis David](o_clavis_david_et_sceptrum)
 $
-Ô Clef de David, ô sceptre de la maison d’Israël ! qui ouvrez, et nul ne peut fermer;
+\addtopline Ô Clef de David, ô sceptre de la maison d’Israël ! qui ouvrez, et nul ne peut fermer;
 qui fermez, et nul ne peut ouvrir : venez et tirez de la prison le captif qui est assis dans les ténèbres et dans l’ombre de la mort.
 $
 
@@ -64,7 +64,7 @@ $Le 21$
 
 ![2:ant:O Oriens](o_oriens_splendor_lucis)
 $
-Ô Orient ! splendeur de la lumière éternelle ! Soleil de justice !
+\addtopline Ô Orient ! splendeur de la lumière éternelle ! Soleil de justice !
 venez, et illuminez ceux qui sont assis dans les ténèbres et dans l’ombre de la mort.
 $
 
@@ -74,7 +74,7 @@ $Le 22$
 
 ![2:ant:O Rex gentium](o_rex_gentium)
 $
-Ô Roi des nations, objet de leurs désirs ! Pierre angulaire qui réunissez en vous les deux peuples !
+\addtopline Ô Roi des nations, objet de leurs désirs ! Pierre angulaire qui réunissez en vous les deux peuples !
 venez et sauvez l’homme que vous avez formé du limon.
 $
 
@@ -86,7 +86,7 @@ $Le 23$
 
 ![2:ant:O Emmanuel](o_emmanuel)
 $
-Ô Emmanuel, notre Roi et notre Législateur ! l’attente des nations et leur sauveur !
+\addtopline Ô Emmanuel, notre Roi et notre Législateur ! l’attente des nations et leur sauveur !
 venez nous sauver, Seigneur notre Dieu !
 $
 
