@@ -39,7 +39,7 @@ Rédempteur de tous les hommes, ô Jésus !
 dans l'élan de votre amour,
 vous vous êtes fait le remède de ses maux.§
 3.~Pour expier le crime universel de notre race,
-victime déstinée à la croix,
+victime destinée à la croix,
 vous sortez de l'auguste sein de la Vierge.§
 4.~Au bruit de votre gloire et de votre puissance,
 à votre nom seul, tout tremble, cieux et enfer,
@@ -96,7 +96,7 @@ au moins diacre; à la place, on lui substitue :
 
 ![](domine_exaudi)
 $\indent\V Seigneur, exaucez ma prière.§
-\R Et que mon cris parvienne jusqu'à vous.$
+\R Et que mon cri parvienne jusqu'à vous.$
 
 > Memores adduntur.
 > Ultima oratione dicta, dicitur:

@@ -31,6 +31,8 @@ qui avez apparu à Moïse dans la flamme du buisson ardent,
 et lui avez donné la Loi sur le Sinaï ; venez nous racheter dans la force de votre bras.
 $
 
+\eject
+
 @(2Dsol)[MagnificatG]
 
 ###### Die 19

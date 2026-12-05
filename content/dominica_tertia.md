@@ -66,6 +66,8 @@ $Psaume 112$
 
 ![](montes_et_omnes_colles.ant)
 
+\bigskip
+
 ![2:ant:Iuste et pie](juste_et_pie_vivamus)
 $
 \addtopline Vivons dans la justice et la piété,
@@ -110,6 +112,8 @@ $
 \addtopline Vous êtes bienheureuse, ô Marie, parce que vous avez cru au Seigneur :
 les choses qui vous ont été dites de la part du Seigneur s'accompliront en vous, alleluia.
 $
+
+\eject
 
 @(8G)[MagnificatG]
 
