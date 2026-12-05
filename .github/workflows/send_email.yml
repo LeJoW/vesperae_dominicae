@@ -2,6 +2,8 @@ name: Send Email on Push via Gmail
 
 on:
   push:
+    branches:
+      - '**'
 
 jobs:
   send-mail:
