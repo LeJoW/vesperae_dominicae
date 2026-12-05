@@ -154,6 +154,7 @@ $
 car Celui qui
 est puissant a fait en moi
 de grandes choses, alleluia.
+\rf{_Lc 1, 48-49_}
 $
 
 \indent\V Immaculáta Concéptio est hódie sanctæ Maríæ Vírginis.§§

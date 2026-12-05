@@ -111,6 +111,7 @@ $
 $
 \addtopline\addtopline Vous êtes bienheureuse, ô Marie, parce que vous avez cru au Seigneur :
 les choses qui vous ont été dites de la part du Seigneur s'accompliront en vous, alleluia.
+\rf{_Lc 1, 45_}
 $
 
 \eject
