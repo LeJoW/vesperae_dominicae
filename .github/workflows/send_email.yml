@@ -13,7 +13,7 @@ jobs:
           server_address: smtp.gmail.com
           server_port: 465
           username: ${{ secrets.GMAIL_USER }}
-          password: ${{ secrets.GMAIL_KEY }}
+          password: ${{ secrets.GOOGLE_KEY }}
           subject: "Mise à jour sur ${{ github.repository }}"
           to: "ludovicmariemoreau@icloud.com, elle.git.wilke@gmail.com"
           from: ${{ github.actor }} <${{ secrets.GMAIL_USER }}>
