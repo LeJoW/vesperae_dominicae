@@ -55,7 +55,7 @@ $
 \medskip
 
 ![](rorate_caeli)
-$\indent\V Cieux, répandez la rosée, et que les nuées fassent pleuvoir le Juste.§
+$\addtopline\indent\V Cieux, répandez la rosée, et que les nuées fassent pleuvoir le Juste.§
 \R Que la terre s’ouvre et germe le Sauveur.$
 
 \label{capitul}
